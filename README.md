@@ -152,16 +152,6 @@ Executar testes de uma classe específica:
 - JUnit 5
 - Mockito
 
-## 📝 Histórico de Commits
-
-1. **Initial commit** - Projeto Store API com modelos básicos
-2. **Commit 1** - Adicionar repositórios, serviços e lógica de negócio
-3. **Commit 2** - Adicionar tratamento de exceções e controllers REST
-4. **Commit 3** - Adicionar DTOs e mapeadores
-5. **Commit 4** - Adicionar configurações OpenAPI, CORS e utilitários
-6. **Commit 5** - Adicionar testes unitários para services e mappers
-7. **Commit 6** - Melhorar modelos com índices JPA, constraints e otimizações
-8. **Commit 7** - Adicionar endpoints de relatórios e health check
 
 ## 🎯 Próximas Melhorias
 
