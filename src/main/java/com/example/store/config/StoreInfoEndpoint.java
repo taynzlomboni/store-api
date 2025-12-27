@@ -1,17 +1,21 @@
 package com.example.store.config;
 
-import org.springframework.boot.actuate.endpoint.web.annotation.RestControllerEndpoint;
-import org.springframework.stereotype.Component;
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
 
 import java.util.HashMap;
 import java.util.Map;
 
-@Component
-@RestControllerEndpoint(id = "store-info")
+@RestController
+@RequestMapping("/api/info")
+@Tag(name = "Informações", description = "Informações da aplicação")
 public class StoreInfoEndpoint {
 
     @GetMapping
+    @Operation(summary = "Informações da Store API", description = "Retorna informações técnicas da aplicação")
     public Map<String, String> storeInfo() {
         Map<String, String> info = new HashMap<>();
         info.put("nome", "Store API");
