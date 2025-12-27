@@ -6,7 +6,7 @@ import jakarta.validation.constraints.PositiveOrZero;
 import lombok.*;
 
 @Entity
-@Table(name = "produtos")
+@Table(name = "produtos", indexes = @Index(name = "idx_produto_nome", columnList = "nome"))
 @Data
 @NoArgsConstructor
 @AllArgsConstructor
@@ -17,10 +17,13 @@ public class Produto {
     private Long id;
 
     @NotBlank
+    @jakarta.persistence.Column(length = 200, nullable = false)
     private String nome;
 
+    @jakarta.persistence.Column(length = 1000)
     private String descricao;
 
     @PositiveOrZero
+    @jakarta.persistence.Column(precision = 10, scale = 2)
     private Double preco;
 }
